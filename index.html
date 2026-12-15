@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yatharth's student portfolio exploring computational space science, orbital mechanics, and scientific data analysis.">
+  <title>Yatharth | Computational Space Science</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <nav class="nav">
+      <a class="brand" href="#top"><span class="brand-mark">Y.</span><span>YATHARTH <small>RESEARCH PORTFOLIO</small></span></a>
+      <div class="nav-links">
+        <a href="#projects">Projects</a><a href="#approach">Approach</a><a href="#about">About</a>
+        <a class="nav-cta" href="mailto:YOUR_EMAIL@example.com">Contact ↗</a>
+      </div>
+    </nav>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> CLASS XI · GURGAON, INDIA</div>
+          <h1>Learning to ask<br>better <em>scientific</em><br>questions.</h1>
+          <p class="hero-lede">I’m a school student exploring space science through code, mathematical models, and reproducible analysis. This portfolio is a work in progress—and a record of what I learn by building and testing.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#projects">Explore projects <span>↓</span></a>
+            <a class="button secondary" href="#approach">How I work</a>
+          </div>
+          <div class="hero-note"><span class="note-line"></span><span>Curiosity first. Evidence always. Claims kept proportional to results.</span></div>
+        </div>
+        <div class="orbit-visual" aria-label="Animated orbital paths illustration">
+          <div class="space-grid"></div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+          <div class="planet"></div><div class="satellite satellite-one">✦</div><div class="satellite satellite-two">✧</div>
+          <div class="visual-label label-top">TWO-BODY MODEL <span>01</span></div>
+          <div class="visual-label label-bottom">NUMERICAL EXPERIMENTS <span>02</span></div>
+          <div class="visual-coord">28°27′N<br>77°02′E</div>
+        </div>
+      </section>
+
+      <section class="ticker" aria-label="Areas of interest">
+        <span>SPACE SCIENCE</span><i>✳</i><span>COMPUTATIONAL MODELLING</span><i>✳</i><span>SCIENTIFIC PYTHON</span><i>✳</i><span>DATA & UNCERTAINTY</span>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading">
+          <div><div class="eyebrow">01 / SELECTED WORK</div><h2>Small models.<br><em>Real questions.</em></h2></div>
+          <p>These projects are designed to be runnable, inspectable, and improved—not just screenshots. Read each project’s assumptions and limitations before interpreting its output.</p>
+        </div>
+
+        <article class="feature-project">
+          <div class="project-art orbit-art">
+            <div class="art-tag">INTERACTIVE DEMO · RUNS IN BROWSER</div>
+            <canvas id="orbitCanvas" width="680" height="420" aria-label="Simulated orbit plot"></canvas>
+            <div class="canvas-caption"><span><b class="legend-dot blue"></b> Predicted trajectory</span><span><b class="legend-dot gold"></b> Central body</span></div>
+          </div>
+          <div class="project-copy">
+            <div class="project-meta"><span>PROJECT 01</span><span class="status">● INTERACTIVE</span></div>
+            <h3>OrbitLab</h3>
+            <p class="project-subtitle">A two-body orbital mechanics explorer</p>
+            <p>How does orbital speed change a satellite’s path? This browser demo numerically integrates a simplified gravitational model and lets you change the initial tangential speed to explore bound, near-circular, and escaping trajectories.</p>
+            <div class="chips"><span>JavaScript</span><span>Newtonian gravity</span><span>Velocity Verlet</span></div>
+            <div class="project-links"><a href="#orbit-controls">Try the simulation ↓</a><a href="projects/orbitlab/README.md">Read method & limits ↗</a></div>
+          </div>
+        </article>
+
+        <div class="demo-controls" id="orbit-controls">
+          <div class="control-intro"><div class="eyebrow">LIVE EXPERIMENT</div><h3>Change one variable.</h3><p>Use an idealised Earth-centred model. This is a learning simulation, not a flight-planning tool.</p></div>
+          <div class="control-panel">
+            <label for="altitude">Initial altitude <output id="altitudeOut">400 km</output></label>
+            <input id="altitude" type="range" min="200" max="2000" step="50" value="400">
+            <label for="speed">Tangential speed <output id="speedOut">7.67 km/s</output></label>
+            <input id="speed" type="range" min="0.5" max="12" step="0.05" value="7.67">
+            <div class="stats"><div><small>ESCAPE SPEED</small><strong id="escapeOut">10.85 km/s</strong></div><div><small>CIRCULAR SPEED</small><strong id="circularOut">7.67 km/s</strong></div><div><small>MODEL STATUS</small><strong id="statusOut">Bound orbit</strong></div></div>
+            <button id="resetOrbit" class="button secondary small">Reset to circular orbit ↺</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="card-top"><span class="project-number">02</span><span class="card-icon">↗</span></div>
+            <div class="mini-graphic calculator-graphic"><div class="mini-orbit"></div><div class="mini-planet"></div><span>v = √(μ/r)</span></div>
+            <div class="project-meta"><span>PYTHON · CLI</span><span class="status status-muted">LOCAL RUN</span></div>
+            <h3>Orbit Parameters</h3>
+            <p>A command-line calculator for circular orbital speed, orbital period, and escape speed at a chosen altitude. Includes unit handling and tests for basic physical relationships.</p>
+            <div class="chips"><span>Python</span><span>Unit tests</span><span>Physics</span></div>
+            <a class="card-link" href="projects/orbit-calculator/README.md">Explore code & run it ↗</a>
+          </article>
+          <article class="project-card">
+            <div class="card-top"><span class="project-number">03</span><span class="card-icon">⌁</span></div>
+            <div class="mini-graphic data-graphic"><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>TIME SERIES / QA</span></div>
+            <div class="project-meta"><span>PYTHON · DATA</span><span class="status status-muted">LOCAL RUN</span></div>
+            <h3>SignalCheck</h3>
+            <p>A small scientific time-series analyser that validates CSV input, reports summary statistics, flags unusually large changes, and exports a plot. The included sample is synthetic and labelled as such.</p>
+            <div class="chips"><span>Python</span><span>CSV</span><span>Matplotlib</span></div>
+            <a class="card-link" href="projects/signalcheck/README.md">Explore code & run it ↗</a>
+          </article>
+        </div>
+        <p class="honesty-note"><strong>Research note:</strong> OrbitLab uses a simplified two-body model; Orbit Parameters uses standard idealised equations; SignalCheck’s included dataset is synthetic. No project claims to use live satellite telemetry or to produce operational predictions.</p>
+      </section>
+
+      <section class="method-section" id="approach">
+        <div class="method-heading"><div class="eyebrow">02 / WORKING METHOD</div><h2>Code is only<br><em>the beginning.</em></h2></div>
+        <div class="method-list">
+          <div class="method-row"><span>01</span><div><h3>State the question</h3><p>Define the variable, expected relationship, and what evidence would change my mind.</p></div></div>
+          <div class="method-row"><span>02</span><div><h3>Make assumptions visible</h3><p>Document what the model ignores, what units it uses, and where it should not be trusted.</p></div></div>
+          <div class="method-row"><span>03</span><div><h3>Test and reproduce</h3><p>Keep run instructions, test cases, and data provenance so another person can check the work.</p></div></div>
+          <div class="method-row"><span>04</span><div><h3>Improve through feedback</h3><p>Track changes, investigate unexpected outputs, and write down what remains unresolved.</p></div></div>
+        </div>
+      </section>
+
+      <section class="about-section" id="about">
+        <div class="about-mark">Y.</div>
+        <div class="about-copy"><div class="eyebrow">03 / ABOUT</div><h2>Student today.<br><em>Researcher in training.</em></h2>
+          <p>I’m Yatharth, a Class XI student at Delhi Public School, Gurgaon, studying PCM with Computer Science and AI. I’m interested in the intersection of computation, physics, and aerospace—and in learning how real research teams turn uncertain questions into testable work.</p>
+          <p>I’m currently building my foundations in Python, mathematical modelling, and scientific data analysis. I welcome feedback on the code, assumptions, and next steps.</p>
+          <div class="about-actions"><a class="button primary" href="mailto:YOUR_EMAIL@example.com">Get in touch ↗</a><a class="button secondary" href="https://github.com/" target="_blank" rel="noreferrer">GitHub profile ↗</a></div>
+        </div>
+      </section>
+    </main>
+    <footer><span>© <span id="year"></span> Yatharth · Built to learn in public.</span><span>Made with HTML, CSS, JavaScript & Python.</span><a href="#top">Back to top ↑</a></footer>
+  </div>
+  <script src="assets/orbitlab.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
